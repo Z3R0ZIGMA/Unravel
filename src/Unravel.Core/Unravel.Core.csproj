@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="System.Management" Version="10.0.15" />
+    <PackageReference Include="System.Management" Version="10.0.16" />
     <!-- EventLogReader for the stability section (plan.md 5.2) -->
     <PackageReference Include="System.Diagnostics.EventLog" Version="10.0.15" />
   </ItemGroup>
